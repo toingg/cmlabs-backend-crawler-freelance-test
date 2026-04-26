@@ -1,0 +1,22 @@
+# Binaries
+/server
+/bin/
+*.exe
+*.test
+*.out
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.tmp
+
+.env
+
+*.log
+
+output/snapshots/**/*.tmp
+storage/snapshots/**/*.tmp
+
+PLAN.md

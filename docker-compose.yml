@@ -1,0 +1,17 @@
+# Jalankan hanya Chromium headless sebagai remote service.
+# Go app tetap di-run lokal: go run ./cmd/server
+#
+# Usage:
+#   docker compose up -d        # start Chrome
+#   go run ./cmd/server         # start API
+#
+# Set di .env:
+#   CHROME_REMOTE_URL=ws://localhost:9222
+
+services:
+  chrome:
+    image: chromedp/headless-shell:latest
+    ports:
+      - "9222:9222"
+    shm_size: "2gb"
+    restart: unless-stopped
